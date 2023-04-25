@@ -63,10 +63,11 @@ The remote branch must be be protected so that commits can be only merged via pu
 ## Working with the release and master branches
 A few rules should be followed:
 - A release branch must be protected: nothing shall be merged without a pull request and code review.
-- No features shall be added to a release branch: the release branch serves for bug fixing and testing features that are planned to be included in the release
-- Any merged fix must be re-tested
-- Relevant issues must not be closed until testing is complete
-- All commits should be eventually merged into the master branch
+- No features shall be added to a release branch: the release branch serves for bug fixing and testing features that are planned to be included in the release.
+- Any merged fix must be re-tested.
+- Relevant issues must not be closed until testing is complete.
+- All commits should be eventually merged into the master branch.
+- Release branches should not be deleted.
 
 ### Managing new commits in the release and master branches
 There are two options:
